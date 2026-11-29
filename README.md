@@ -23,5 +23,3 @@ port->setDataBits(QSerialPort::DataBits::Data8);
 port->setParity(QSerialPort::Parity::NoParity);
 port->setStopBits(QSerialPort::StopBits::OneStop);
 ```
- 
-Si votre sondeur utilise d'autres paramètres, modifiez-les dans `Sondeur_marin.cpp` (ligne 78).
